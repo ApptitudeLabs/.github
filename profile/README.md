@@ -5,8 +5,8 @@ We build iOS apps, websites and the backends behind them. We're a development st
 ## Our products
 
 - **[FlightsPath](https://flightspath.apptitude-labs.com)** (now in pilot): flight school management. A booking is checked against the aircraft's inspections and the student's medical before it's confirmed. Maintenance, courses and billing are in the same place.
-- **[TransitDMV](https://transitdmv.apptitude-labs.com)** (coming soon): live Metro and Metrobus arrivals for DC, Maryland and Virginia, opening on your nearest station.
-- **[Athany](https://athany.apptitude-labs.com)** (2.0 coming soon): prayer times, Qibla and Ramadan tools, with widgets and a prayer tracker.
+- **[TransitDMV](https://transitdmv.apptitude-labs.com)**: live Metro and Metrobus arrivals for DC, Maryland and Virginia, opening on your nearest station.
+- **[Athany](https://athany.apptitude-labs.com)**: prayer times, Qibla and Ramadan tools, with widgets and a prayer tracker.
 
 ## Open source
 
